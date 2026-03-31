@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About JS Group - Leading the future of physical and digital foundations.">
+    <title>About Us - JS Group</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header" style="background: rgba(10, 10, 10, 0.95); backdrop-filter: blur(10px); padding: 1rem 0; box-shadow: 0 2px 20px rgba(0,0,0,0.5); border-bottom: 1px solid rgba(212, 175, 55, 0.2);">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="assets/Adobe Express - file.png" alt="Company Logo" class="header-logo">
+                <span class="logo-text">JS GROUP OF INFRASTRUCTURE<br>PRIVATE LIMITED</span>
+            </a>
+            <input type="checkbox" id="mobile-menu-check">
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="about.html" style="color: var(--primary);">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label for="mobile-menu-check" class="menu-toggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="section" id="about-hero" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h1 class="section-title">About Our Company</h1>
+                <div class="divider"></div>
+                <p class="section-subtitle">Pioneering infrastructure and technology solutions worldwide.</p>
+            </div>
+            
+            <div class="about-grid mt-3">
+                <div class="about-image fade-in-up">
+                    <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1000');" role="img" aria-label="Corporate architecture skyscraper"></div>
+                </div>
+                <div class="about-text fade-in-up stagger-2">
+                    <h2 style="font-family: var(--font-heading); font-size: 2rem; color: var(--secondary); margin-bottom: 1rem;">Our Vision & Mission</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.8;">JS Group is a highly integrated consortium leading across multiple horizons. Established with a vision to merge structural brilliance with digital foresight, we set benchmarks in the infrastructure and IT domain.</p>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.8;">We believe in the power of synergy. By bringing together world-class engineers, architects, and IT specialists, we tackle complex problems with innovative methodologies ensuring projects are delivered flawlessly. Our commitment to sustainability, quality, and technical superiority ensures that a JS Group project stands as a testament to futuristic thinking.</p>
+                    <a href="#contact" class="btn btn-primary mt-3">Contact Us</a>
+                </div>
+            </div>
+            
+            <div class="features-grid" style="margin-top: 5rem; grid-template-columns: repeat(3, 1fr);">
+                <div class="feature-card fade-in-up stagger-1">
+                    <div class="feature-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Mission</h3>
+                    <p>To provide cutting-edge infrastructure and scalable technology that powers a smarter future.</p>
+                </div>
+                <div class="feature-card fade-in-up stagger-2">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Values</h3>
+                    <p>Integrity, innovation, and unwavering commitment to client success.</p>
+                </div>
+                <div class="feature-card fade-in-up stagger-3">
+                    <div class="feature-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Global Reach</h3>
+                    <p>Delivering large-scale, enterprise-ready solutions across borders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <!-- Col 1: Brand & Contact -->
+            <div class="footer-col">
+                <h3 class="footer-logo">JS GROUP OF INFRASTRUCTURE PRIVATE LIMITED</h3>
+                <p>Leading the future of physical and digital foundations. Building a connected world.</p>
+                <ul class="contact-details mt-3">
+                    <li><i class="fas fa-phone-alt"></i> +91 8579047979</li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:jsgroupofcompanies.pvtlimited@gmail.com">jsgroupofcompanies.pvtlimited@gmail.com</a></li>
+                </ul>
+            </div>
+            
+            <!-- Col 2: Site Map -->
+            <div class="footer-col">
+                <h4>Site Map</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Social Media -->
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/company/113033031/admin/dashboard/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JS Group of Infrastructure Development Private Limited. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script removed for static version -->
+</body>
+</html>
